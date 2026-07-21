@@ -1,26 +1,170 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #17261f;
+
+  --color-navy-950: #101d17;
+  --color-navy-900: #15251d;
+  --color-navy-800: #1c3026;
+  --color-navy-700: #294034;
+  --color-navy-600: #3a5646;
+  --color-navy-500: #4f6f5a;
+
+  --color-gold-300: #e9d6a8;
+  --color-gold-400: #dab97a;
+  --color-gold-500: #c39a52;
+  --color-gold-600: #a87f3e;
+  --color-gold-700: #8a6731;
+
+  --color-sand-50: #faf7f1;
+  --color-sand-100: #f3ede1;
+  --color-sand-200: #e7dcc6;
+  --color-sand-300: #d6c6a3;
+
+  --shadow-luxury: 0 20px 60px -15px rgba(16, 29, 23, 0.3);
+}
+
+:root[data-theme="dark"],
+.dark {
+  --background: #101d17;
+  --foreground: #f3ede1;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-navy-950: var(--color-navy-950);
+  --color-navy-900: var(--color-navy-900);
+  --color-navy-800: var(--color-navy-800);
+  --color-navy-700: var(--color-navy-700);
+  --color-navy-600: var(--color-navy-600);
+  --color-navy-500: var(--color-navy-500);
+
+  --color-gold-300: var(--color-gold-300);
+  --color-gold-400: var(--color-gold-400);
+  --color-gold-500: var(--color-gold-500);
+  --color-gold-600: var(--color-gold-600);
+  --color-gold-700: var(--color-gold-700);
+
+  --color-sand-50: var(--color-sand-50);
+  --color-sand-100: var(--color-sand-100);
+  --color-sand-200: var(--color-sand-200);
+  --color-sand-300: var(--color-sand-300);
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  :root:not([data-theme="light"]) {
+    --background: #101d17;
+    --foreground: #f3ede1;
   }
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: var(--color-gold-500);
+  color: var(--color-navy-950);
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.glass {
+  background: color-mix(in srgb, var(--color-navy-950) 55%, transparent);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+}
+
+.glass-light {
+  background: color-mix(in srgb, #ffffff 70%, transparent);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    var(--color-gold-600) 20%,
+    var(--color-gold-300) 40%,
+    var(--color-gold-500) 60%,
+    var(--color-gold-600) 80%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 6s linear infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 14s linear infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.form-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--color-navy-950) 12%, transparent);
+  background: #fff;
+  padding: 0.7rem 1rem;
+  font-size: 0.9rem;
+  color: var(--color-navy-950);
+  transition: border-color 0.2s ease;
+}
+
+.form-input::placeholder {
+  color: color-mix(in srgb, var(--color-navy-950) 40%, transparent);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-gold-500);
+}
+
+.dark .form-input {
+  background: color-mix(in srgb, #ffffff 6%, transparent);
+  border-color: color-mix(in srgb, #ffffff 15%, transparent);
+  color: #ffffff;
+}
+
+.dark .form-input::placeholder {
+  color: color-mix(in srgb, #ffffff 40%, transparent);
 }
