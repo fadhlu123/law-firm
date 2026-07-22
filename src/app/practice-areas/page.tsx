@@ -19,7 +19,7 @@ export default function PracticeAreasPage() {
       <PageHero
         eyebrow="Practice Areas"
         title="Twenty Practice Areas, One Point of Contact"
-        description="Whatever the matter — corporate, contentious, regulatory, or personal — our practice groups coordinate under a single partner so advice stays consistent across every angle of your case."
+        description="Whatever the matter (corporate, contentious, regulatory, or personal), our practice groups coordinate under a single partner so advice stays consistent across every angle of your case."
       />
 
       <section className="bg-white py-24 dark:bg-navy-950">

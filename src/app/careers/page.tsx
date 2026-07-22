@@ -32,7 +32,7 @@ const benefits = [
   {
     icon: Briefcase,
     title: "Real Responsibility",
-    description: "Associates run their own case files under partner supervision — not years of document review before real work begins.",
+    description: "Associates run their own case files under partner supervision, not years of document review before real work begins.",
   },
 ];
 

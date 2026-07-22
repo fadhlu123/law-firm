@@ -45,7 +45,7 @@ export function Hero({
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
             {firm.shortName} advises governments, institutions, and private clients on
-            the matters that matter most — with the discretion, precision, and
+            the matters that matter most, with the discretion, precision, and
             partner-level attention a Dubai law firm of record should provide.
           </p>
 

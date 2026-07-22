@@ -70,7 +70,7 @@ export function BookConsultationForm() {
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <Field label="Full Name" error={errors.name?.message}>
-          <input {...register("name")} type="text" className="form-input" placeholder="Jane Doe" />
+          <input {...register("name")} type="text" className="form-input" placeholder="Your Full Name" />
         </Field>
         <Field label="Phone Number" error={errors.phone?.message}>
           <input {...register("phone")} type="tel" className="form-input" placeholder="+971 5X XXX XXXX" />
@@ -78,7 +78,7 @@ export function BookConsultationForm() {
       </div>
 
       <Field label="Email Address" error={errors.email?.message}>
-        <input {...register("email")} type="email" className="form-input" placeholder="jane@example.com" />
+        <input {...register("email")} type="email" className="form-input" placeholder="email@example.com" />
       </Field>
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">

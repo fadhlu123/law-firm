@@ -146,7 +146,7 @@ export function Footer() {
             </form>
             {subscribed && (
               <p className="mt-2 text-xs text-gold-400">
-                Thank you — you&apos;re subscribed to our insights list.
+                Thank you, you&apos;re subscribed to our insights list.
               </p>
             )}
           </div>

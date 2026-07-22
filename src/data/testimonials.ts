@@ -58,7 +58,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "t7",
     quote:
-      "The arbitration team's construction expertise showed in every submission — this wasn't generalist litigation dressed up as construction knowledge, it was the real thing.",
+      "The arbitration team's construction expertise showed in every submission. This wasn't generalist litigation dressed up as construction knowledge, it was the real thing.",
     clientName: "Legal Counsel",
     clientTitle: "International EPC contractor",
     practiceAreaSlug: "arbitration",

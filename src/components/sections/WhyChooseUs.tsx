@@ -20,7 +20,7 @@ const reasons = [
     icon: ShieldCheck,
     title: "Partner-Level Attention",
     description:
-      "A named partner oversees every matter from intake to resolution — never delegated entirely to junior staff.",
+      "A named partner oversees every matter from intake to resolution and never delegates it entirely to junior staff.",
   },
   {
     icon: MessageSquareText,

@@ -46,7 +46,7 @@ export const practiceAreas: PracticeArea[] = [
     slug: "commercial-litigation",
     name: "Commercial Litigation",
     shortDescription:
-      "Robust representation before the UAE courts in high-value commercial and contractual disputes.",
+      "Assertive representation before the UAE courts in high-value commercial and contractual disputes.",
     icon: "Gavel",
     overview:
       "We represent claimants and defendants in commercial disputes before the Dubai Courts, the Abu Dhabi Judicial Department, and the onshore federal courts, as well as in the common-law courts of the DIFC and ADGM. Our commercial litigation team handles shareholder disputes, breach of contract claims, agency terminations, and cross-border enforcement matters.\n\nBecause litigation strategy in the UAE often runs in parallel with settlement negotiation, we build case strategy around the client's commercial objective, not simply the strongest legal argument on paper.",
@@ -78,7 +78,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Do I need a UAE judgment if my contract has a foreign arbitration clause?",
         answer:
-          "No — if your contract provides for arbitration seated abroad, that clause generally displaces the local courts' jurisdiction over the merits, and the UAE courts' role is limited to recognising and enforcing the resulting award under the New York Convention.",
+          "No. If your contract provides for arbitration seated abroad, that clause generally displaces the local courts' jurisdiction over the merits, and the UAE courts' role is limited to recognising and enforcing the resulting award under the New York Convention.",
       },
     ],
     relatedSlugs: ["civil-litigation", "arbitration", "debt-recovery"],
@@ -114,7 +114,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Is there a cap on damages in UAE civil claims?",
         answer:
-          "There is no statutory cap in general civil claims, but UAE courts assess damages conservatively and require clear proof of loss — speculative or unliquidated damages claims are far harder to sustain than in some common-law jurisdictions.",
+          "There is no statutory cap in general civil claims, but UAE courts assess damages conservatively and require clear proof of loss. Speculative or unliquidated damages claims are far harder to sustain than in some common-law jurisdictions.",
       },
       {
         question: "Can I sue in English if I don't read Arabic?",
@@ -131,7 +131,7 @@ export const practiceAreas: PracticeArea[] = [
       "Discreet, sensitive counsel on divorce, custody, guardianship, and matrimonial matters under UAE law.",
     icon: "Users",
     overview:
-      "Family law in the UAE sits at the intersection of civil law, Sharia principles, and — since 2022 — a dedicated personal status framework for non-Muslim expatriates that allows foreign residents to opt into a more familiar civil regime for divorce and custody.\n\nOur family law team handles matters with the discretion the subject matter demands, and works closely with clients to protect children's welfare and long-term financial security through the process.",
+      "Family law in the UAE sits at the intersection of civil law, Sharia principles, and (since 2022) a dedicated personal status framework for non-Muslim expatriates that allows foreign residents to opt into a more familiar civil regime for divorce and custody.\n\nOur family law team handles matters with the discretion the subject matter demands, and works closely with clients to protect children's welfare and long-term financial security through the process.",
     services: [
       "Divorce proceedings under both the general Personal Status Law and the Civil Personal Status Law for non-Muslims",
       "Child custody, guardianship, and relocation matters",
@@ -191,12 +191,12 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "What protections exist for off-plan property buyers in Dubai?",
         answer:
-          "Off-plan sales must run through RERA-regulated escrow accounts, and developers can only draw funds against verified construction progress. If a project stalls, buyers have defined rights to compensation or unit transfer under Law No. 8 of 2007 and its amendments — we help clients enforce these.",
+          "Off-plan sales must run through RERA-regulated escrow accounts, and developers can only draw funds against verified construction progress. If a project stalls, buyers have defined rights to compensation or unit transfer under Law No. 8 of 2007 and its amendments. We help clients enforce these rights when a developer falls short.",
       },
       {
         question: "Can a landlord raise rent above the RERA index?",
         answer:
-          "No — rent increases on renewal are capped by the Dubai rental increase calculator (RERA index), and any increase above the permitted percentage can be challenged before the Rental Dispute Settlement Centre.",
+          "No. Rent increases on renewal are capped by the Dubai rental increase calculator (RERA index), and any increase above the permitted percentage can be challenged before the Rental Dispute Settlement Centre.",
       },
       {
         question: "Is foreign ownership of property restricted in Dubai?",
@@ -278,7 +278,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Are non-compete clauses enforceable in the UAE?",
         answer:
-          "Yes, provided the restriction is reasonable in duration, geographic scope, and the type of work restricted, and is necessary to protect a legitimate business interest — UAE courts will strike down clauses that go further than necessary.",
+          "Yes, provided the restriction is reasonable in duration, geographic scope, and the type of work restricted, and is necessary to protect a legitimate business interest. UAE courts will strike down clauses that go further than that.",
       },
       {
         question: "Can an employer terminate a contract without notice?",
@@ -319,7 +319,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "How does a murabaha financing structure work?",
         answer:
-          "In a murabaha, the bank purchases the underlying asset and on-sells it to the customer at a disclosed mark-up, repayable in instalments — this avoids interest in the conventional sense while achieving a broadly equivalent commercial outcome, subject to Sharia board approval of the structure.",
+          "In a murabaha, the bank purchases the underlying asset and on-sells it to the customer at a disclosed mark-up, repayable in instalments. This avoids interest in the conventional sense while achieving a broadly equivalent commercial outcome, subject to Sharia board approval of the structure.",
       },
       {
         question: "Is UAE Central Bank approval required to lend to UAE borrowers?",
@@ -336,7 +336,7 @@ export const practiceAreas: PracticeArea[] = [
       "Fast, assertive recovery of commercial debts through negotiation, litigation, and enforcement.",
     icon: "Banknote",
     overview:
-      "We recover commercial and personal debts on behalf of banks, suppliers, landlords, and individuals, using the full toolkit available under UAE law: payment orders, precautionary attachments, cheque-based criminal complaints, and full civil proceedings where negotiation fails.\n\nOur approach is calibrated to the size of the debt — smaller claims are pursued through summary and payment-order procedures designed to resolve quickly, while larger or disputed claims are litigated with a full evidentiary record.",
+      "We recover commercial and personal debts on behalf of banks, suppliers, landlords, and individuals, using the full toolkit available under UAE law: payment orders, precautionary attachments, cheque-based criminal complaints, and full civil proceedings where negotiation fails.\n\nOur approach is calibrated to the size of the debt: smaller claims are pursued through summary and payment-order procedures designed to resolve quickly, while larger or disputed claims are litigated with a full evidentiary record.",
     services: [
       "Demand letters and structured settlement negotiation",
       "Payment order applications for undisputed debts",
@@ -360,7 +360,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "What is a payment order and when can I use one?",
         answer:
-          "A payment order (أمر الأداء) is a summary procedure available for clear, undisputed debts evidenced in writing — such as an unpaid invoice or acknowledged loan — allowing recovery without a full trial, often within weeks rather than months.",
+          "A payment order (أمر الأداء) is a summary procedure available for clear, undisputed debts evidenced in writing, such as an unpaid invoice or acknowledged loan, allowing recovery without a full trial, often within weeks rather than months.",
       },
       {
         question: "Can I recover a debt from a company that has since closed?",
@@ -401,7 +401,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Can a contractor suspend works for non-payment in the UAE?",
         answer:
-          "Suspension rights depend on the contract's express terms — FIDIC-based contracts typically permit suspension after a defined notice period for unpaid certified sums, but the right does not exist automatically under general UAE civil law absent contractual wording.",
+          "Suspension rights depend on the contract's express terms. FIDIC-based contracts typically permit suspension after a defined notice period for unpaid certified sums, but the right does not exist automatically under general UAE civil law absent contractual wording.",
       },
       {
         question: "Where are major UAE construction disputes usually resolved?",
@@ -437,17 +437,17 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "What should I do if I'm summoned for police questioning in Dubai?",
         answer:
-          "Attend as required — failing to appear can itself create legal exposure — but seek legal advice immediately beforehand; you are entitled to have a lawyer accompany you during questioning, and early legal input often shapes the entire trajectory of a case.",
+          "Attend as required, since failing to appear can itself create legal exposure, but seek legal advice immediately beforehand. You are entitled to have a lawyer accompany you during questioning, and early legal input often shapes the entire trajectory of a case.",
       },
       {
         question: "Can I leave the UAE while under criminal investigation?",
         answer:
-          "Not necessarily — a travel ban may be imposed during investigation or pending trial, and attempting to leave without resolving it can result in detention at the airport. We routinely act to have unwarranted travel bans lifted where appropriate.",
+          "Not necessarily. A travel ban may be imposed during investigation or pending trial, and attempting to leave without resolving it can result in detention at the airport. We routinely act to have unwarranted travel bans lifted where appropriate.",
       },
       {
         question: "Is defamation a criminal offence in the UAE?",
         answer:
-          "Yes — defamation, including certain statements made online or on social media, can give rise to criminal liability under UAE cybercrime and penal legislation, in addition to any civil claim for damages.",
+          "Yes. Defamation, including certain statements made online or on social media, can give rise to criminal liability under UAE cybercrime and penal legislation, in addition to any civil claim for damages.",
       },
     ],
     relatedSlugs: ["civil-litigation", "commercial-litigation", "debt-recovery"],
@@ -478,12 +478,12 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Is a DIAC arbitral award enforceable outside the UAE?",
         answer:
-          "Yes — the UAE is a signatory to the New York Convention, so a DIAC or other UAE-seated award is generally enforceable in the more than 170 other contracting states, subject to the limited grounds for refusal set out in the Convention.",
+          "Yes. The UAE is a signatory to the New York Convention, so a DIAC or other UAE-seated award is generally enforceable in more than 170 other contracting states, subject to the limited grounds for refusal set out in the Convention.",
       },
       {
         question: "How long does arbitration take compared to court litigation in the UAE?",
         answer:
-          "Institutional arbitration under DIAC or similar rules commonly concludes in twelve to eighteen months for a mid-sized commercial dispute, though complex, multi-party, or technically dense matters can run longer — generally still faster and more predictable than multi-tier court litigation.",
+          "Institutional arbitration under DIAC or similar rules commonly concludes in twelve to eighteen months for a mid-sized commercial dispute, though complex, multi-party, or technically dense matters can run longer. Even then, arbitration is generally faster and more predictable than multi-tier court litigation.",
       },
       {
         question: "Can I get emergency relief before a tribunal is even formed?",
@@ -524,12 +524,12 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Does a UAE trademark automatically protect my brand across the GCC?",
         answer:
-          "No — UAE registration only protects the mark within the UAE. GCC-wide protection requires separate national filings in each Gulf state, though we can coordinate a single regional filing programme to streamline the process.",
+          "No. UAE registration only protects the mark within the UAE. GCC-wide protection requires separate national filings in each Gulf state, though we can coordinate a single regional filing programme to streamline the process.",
       },
       {
         question: "Can UAE Customs stop counterfeit goods before they reach the market?",
         answer:
-          "Yes — recording a registered trademark with UAE Customs allows border officials to proactively suspend suspected counterfeit shipments, giving rights holders a fast, cost-effective enforcement tool ahead of full litigation.",
+          "Yes. Recording a registered trademark with UAE Customs allows border officials to proactively suspend suspected counterfeit shipments, giving rights holders a fast, cost-effective enforcement tool ahead of full litigation.",
       },
     ],
     relatedSlugs: ["international-trade", "corporate-law", "compliance-regulatory"],
@@ -565,7 +565,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Do free zone companies still benefit from a 0% tax rate?",
         answer:
-          "Qualifying Free Zone Persons can continue to benefit from a 0% rate on qualifying income, provided they meet substance, activity, and de minimis conditions — non-qualifying income is taxed at the standard rate, so structuring and record-keeping matter considerably.",
+          "Qualifying Free Zone Persons can continue to benefit from a 0% rate on qualifying income, provided they meet substance, activity, and de minimis conditions. Non-qualifying income is taxed at the standard rate, so structuring and record-keeping matter considerably.",
       },
       {
         question: "Is VAT registration mandatory for every UAE business?",
@@ -611,7 +611,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Which conventions apply to cargo claims arising from UAE ports?",
         answer:
-          "The UAE's approach draws on the Hague-Visby-influenced provisions incorporated into its Maritime Law, and the applicable regime often also depends on the bill of lading's own paramount clause — we review both in tandem when assessing a cargo claim.",
+          "The UAE's approach draws on the Hague-Visby-influenced provisions incorporated into its Maritime Law, and the applicable regime often also depends on the bill of lading's own paramount clause. We review both in tandem when assessing a cargo claim.",
       },
     ],
     relatedSlugs: ["international-trade", "arbitration", "commercial-litigation"],
@@ -642,17 +642,17 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "What is a CEPA and how does it benefit UAE traders?",
         answer:
-          "A Comprehensive Economic Partnership Agreement (CEPA) is a bilateral trade agreement the UAE has signed with a growing list of partner countries, typically reducing or eliminating tariffs on qualifying goods — we assess origin and documentation requirements so clients actually capture the preferential rate.",
+          "A Comprehensive Economic Partnership Agreement (CEPA) is a bilateral trade agreement the UAE has signed with a growing list of partner countries, typically reducing or eliminating tariffs on qualifying goods. We assess origin and documentation requirements so clients actually capture the preferential rate.",
       },
       {
         question: "Do UAE companies need to screen counterparties against sanctions lists?",
         answer:
-          "Yes — UAE-regulated entities, particularly in financial services and trade, are expected to screen counterparties against UN, US, EU, and UAE domestic sanctions lists as part of standard compliance practice, and failures can carry significant regulatory and reputational consequences.",
+          "Yes. UAE-regulated entities, particularly in financial services and trade, are expected to screen counterparties against UN, US, EU, and UAE domestic sanctions lists as part of standard compliance practice, and failures can carry significant regulatory and reputational consequences.",
       },
       {
         question: "Can I challenge a customs valuation decision at a UAE port?",
         answer:
-          "Yes — customs valuation and classification decisions can be appealed through the relevant customs authority's internal review process and, if unresolved, escalated further; timely evidence of transaction value is critical to a successful challenge.",
+          "Yes. Customs valuation and classification decisions can be appealed through the relevant customs authority's internal review process and, if unresolved, escalated further; timely evidence of transaction value is critical to a successful challenge.",
       },
     ],
     relatedSlugs: ["maritime-law", "intellectual-property", "compliance-regulatory"],
@@ -683,17 +683,17 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "What happens if I die in the UAE without a will?",
         answer:
-          "Absent a registered will, UAE courts will generally apply Sharia inheritance principles to the estate of a Muslim, and non-Muslim expatriates' estates were historically also subject to significant uncertainty — registering a will through the DIFC or Abu Dhabi non-Muslim wills registries removes that ambiguity.",
+          "Absent a registered will, UAE courts will generally apply Sharia inheritance principles to the estate of a Muslim, and non-Muslim expatriates' estates were historically also subject to significant uncertainty. Registering a will through the DIFC or Abu Dhabi non-Muslim wills registries removes that ambiguity.",
       },
       {
         question: "Can I appoint a guardian for my children in a UAE will?",
         answer:
-          "Yes — DIFC and Abu Dhabi non-Muslim wills specifically allow parents to nominate a guardian for minor children in the event of death, which UAE courts will generally give effect to absent a compelling reason not to.",
+          "Yes. DIFC and Abu Dhabi non-Muslim wills specifically allow parents to nominate a guardian for minor children in the event of death, which UAE courts will generally give effect to absent a compelling reason not to.",
       },
       {
         question: "Do I still need a will in my home country if I have a DIFC will?",
         answer:
-          "Generally yes for assets located outside the UAE — a DIFC or Abu Dhabi will is designed to govern UAE-situated assets; we advise coordinating it carefully with any home-country will to avoid the two instruments conflicting or accidentally revoking one another.",
+          "Generally yes, for assets located outside the UAE. A DIFC or Abu Dhabi will is designed to govern UAE-situated assets; we advise coordinating it carefully with any home-country will to avoid the two instruments conflicting or accidentally revoking one another.",
       },
     ],
     relatedSlugs: ["family-law", "golden-visa", "corporate-law"],
@@ -705,7 +705,7 @@ export const practiceAreas: PracticeArea[] = [
       "End-to-end company formation guidance across mainland, free zone, and offshore jurisdictions.",
     icon: "Building",
     overview:
-      "Choosing the right corporate vehicle in the UAE is a strategic decision, not just an administrative one — the choice between mainland, free zone, and offshore structures shapes ownership rules, tax treatment, banking access, and where you can actually do business. We guide founders and expanding companies through licensing, entity selection, and bank account opening from a single point of contact.\n\nWe act for solo founders opening their first UAE entity as well as multinationals establishing regional headquarters.",
+      "Choosing the right corporate vehicle in the UAE is a strategic decision, not just an administrative one. The choice between mainland, free zone, and offshore structures shapes ownership rules, tax treatment, banking access, and where you can actually do business. We guide founders and expanding companies through licensing, entity selection, and bank account opening from a single point of contact.\n\nWe act for solo founders opening their first UAE entity as well as multinationals establishing regional headquarters.",
     services: [
       "Free zone and mainland entity selection and licensing",
       "Trade licence applications and activity code structuring",
@@ -724,7 +724,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Which UAE free zone is best for my business?",
         answer:
-          "It depends on your activity, target customers, and whether you need mainland trading access — some free zones specialise in media, technology, or commodities and offer sector-specific licensing and community advantages. We map your business model against the right free zone rather than defaulting to the most well-known one.",
+          "It depends on your activity, target customers, and whether you need mainland trading access. Some free zones specialise in media, technology, or commodities and offer sector-specific licensing and community advantages. We map your business model against the right free zone rather than defaulting to the most well-known one.",
       },
       {
         question: "How long does it take to open a corporate bank account in the UAE?",
@@ -746,7 +746,7 @@ export const practiceAreas: PracticeArea[] = [
       "Eligibility assessment and application support for the UAE's long-term Golden Visa residency categories.",
     icon: "BadgeCheck",
     overview:
-      "The UAE's Golden Visa programme offers renewable long-term residency — commonly five or ten years — to investors, entrepreneurs, professionals, and exceptional talent, without the need for a traditional employer sponsor. We assess eligibility across the available categories and manage the application process end to end, including any underlying corporate or property structuring the category requires.\n\nWe also advise families on dependent sponsorship and on maintaining Golden Visa status through changes in employment or business ownership.",
+      "The UAE's Golden Visa programme offers renewable long-term residency, commonly five or ten years, to investors, entrepreneurs, professionals, and exceptional talent, without the need for a traditional employer sponsor. We assess eligibility across the available categories and manage the application process end to end, including any underlying corporate or property structuring the category requires.\n\nWe also advise families on dependent sponsorship and on maintaining Golden Visa status through changes in employment or business ownership.",
     services: [
       "Eligibility assessment across investor, entrepreneur, and specialised talent categories",
       "Property-investment Golden Visa applications, including title and valuation coordination",
@@ -765,17 +765,17 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "What is the minimum property investment for a Golden Visa?",
         answer:
-          "The real estate investor category generally requires a minimum property value threshold set by federal policy, which can be met through one or more qualifying properties, including in some cases mortgaged property meeting a minimum equity requirement — we confirm current thresholds at the time of application, as they are periodically updated.",
+          "The real estate investor category generally requires a minimum property value threshold set by federal policy, which can be met through one or more qualifying properties, including in some cases mortgaged property meeting a minimum equity requirement. We confirm current thresholds at the time of application, since they are updated periodically.",
       },
       {
         question: "Does a Golden Visa require a UAE employer sponsor?",
         answer:
-          "No — a defining feature of the Golden Visa is that holders sponsor themselves and can sponsor family members directly, without needing an employer or local sponsor, which gives holders significantly more flexibility to change jobs or business activities.",
+          "No. A defining feature of the Golden Visa is that holders sponsor themselves and can sponsor family members directly, without needing an employer or local sponsor, which gives holders significantly more flexibility to change jobs or business activities.",
       },
       {
         question: "Can my children stay on my Golden Visa after they turn 18?",
         answer:
-          "Dependent sons can generally remain sponsored until a defined age if still in education, and dependent daughters can generally remain sponsored regardless of age or marital status, subject to the specific conditions in force at the time — we review this as part of family sponsorship planning.",
+          "Dependent sons can generally remain sponsored until a defined age if still in education, and dependent daughters can generally remain sponsored regardless of age or marital status, subject to the specific conditions in force at the time. We review this as part of family sponsorship planning.",
       },
     ],
     relatedSlugs: ["immigration-law", "business-setup-uae", "real-estate-law"],
@@ -811,12 +811,12 @@ export const practiceAreas: PracticeArea[] = [
       {
         question: "Do free zone companies need to comply with Economic Substance Regulations?",
         answer:
-          "ESR notification and reporting obligations apply to entities carrying out defined 'relevant activities' (such as holding company, finance and leasing, or distribution and service centre activities), regardless of whether they are mainland or free zone — we assess activity classification carefully, as it is frequently misjudged.",
+          "ESR notification and reporting obligations apply to entities carrying out defined 'relevant activities' (such as holding company, finance and leasing, or distribution and service centre activities), regardless of whether they are mainland or free zone. We assess activity classification carefully, since it is frequently misjudged.",
       },
       {
         question: "What triggers a UAE AML compliance obligation for a non-financial business?",
         answer:
-          "Certain 'Designated Non-Financial Businesses and Professions' (DNFBPs) — including real estate agents, dealers in precious metals, and corporate service providers — carry specific AML registration and reporting obligations even though they are not banks, and penalties for non-compliance have become materially stricter.",
+          "Certain 'Designated Non-Financial Businesses and Professions' (DNFBPs), including real estate agents, dealers in precious metals, and corporate service providers, carry specific AML registration and reporting obligations even though they are not banks, and penalties for non-compliance have become materially stricter.",
       },
     ],
     relatedSlugs: ["banking-finance", "tax-law", "corporate-law"],

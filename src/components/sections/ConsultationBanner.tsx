@@ -18,7 +18,7 @@ export function ConsultationBanner() {
           </h2>
           <p className="mt-3 max-w-lg text-white/65">
             Every enquiry receives a confidential initial consultation and a
-            clear view of your options — no obligation.
+            clear view of your options, with no obligation.
           </p>
         </Reveal>
         <Reveal delay={0.15} className="flex flex-col items-center gap-4 sm:flex-row">

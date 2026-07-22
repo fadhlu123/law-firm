@@ -84,7 +84,7 @@ export const lawyers: Lawyer[] = [
     initials: "OF",
     bio: [
       "Omar leads the Criminal Defense practice, representing individuals and corporates in financial crime, cybercrime, and general criminal proceedings before the Dubai and Abu Dhabi public prosecution and courts.",
-      "He is known among clients for being reachable within the hour when a detention or urgent interrogation summons arises — a responsiveness he treats as core to the practice, not an accommodation.",
+      "He is known among clients for being reachable within the hour when a detention or urgent interrogation summons arises, a responsiveness he treats as core to the practice, not an accommodation.",
     ],
     education: [
       "Bachelor of Laws, Sharia & Law, Cairo University",

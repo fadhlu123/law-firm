@@ -10,7 +10,7 @@ import { firm } from "@/data/firm";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Emirates Elite Advocacy and Legal Consultants in Dubai — office address, phone, WhatsApp, email, and an online enquiry form.",
+    "Contact Emirates Elite Advocacy and Legal Consultants in Dubai: office address, phone, WhatsApp, email, and an online enquiry form.",
 };
 
 export default function ContactPage() {

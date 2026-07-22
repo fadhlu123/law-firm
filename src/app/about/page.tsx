@@ -11,7 +11,7 @@ import { firm } from "@/data/firm";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Emirates Elite Advocacy and Legal Consultants — a Dubai law firm advising governments, institutions, and private clients across the UAE since 2006.",
+    "Learn about Emirates Elite Advocacy and Legal Consultants, a Dubai law firm advising governments, institutions, and private clients across the UAE since 2006.",
 };
 
 const milestones = [
@@ -42,7 +42,7 @@ const values = [
   {
     icon: Compass,
     title: "Discretion",
-    description: "Many of our most important matters are never discussed publicly — that is exactly the point.",
+    description: "Many of our most important matters are never discussed publicly. That is exactly the point.",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function AboutPage() {
                 Two decades later, that founding premise still defines how we
                 practise. Every partner at the firm combines rigorous
                 international training with hands-on experience navigating
-                UAE courts, regulators, and commercial norms — because the two
+                UAE courts, regulators, and commercial norms, because the two
                 are inseparable in practice, whatever the marketing materials
                 of larger firms might suggest.
               </p>

@@ -59,7 +59,7 @@ export const faqs: Faq[] = [
     category: "Process",
     question: "How long does it typically take to hear back after I submit an enquiry?",
     answer:
-      "We aim to respond to all new enquiries within one business day, and urgent matters — such as detentions, travel bans, or time-critical injunctions — are triaged immediately upon receipt.",
+      "We aim to respond to all new enquiries within one business day, and urgent matters (such as detentions, travel bans, or time-critical injunctions) are triaged immediately upon receipt.",
   },
   {
     category: "Process",
@@ -77,12 +77,12 @@ export const faqs: Faq[] = [
     category: "Scope",
     question: "Do you handle both individual and corporate clients?",
     answer:
-      "Yes, our practice spans individual and family matters — such as family law, immigration, and wills — alongside corporate, banking, and regulatory work for businesses of all sizes, from founders to listed companies.",
+      "Yes, our practice spans individual and family matters, such as family law, immigration, and wills, alongside corporate, banking, and regulatory work for businesses of all sizes, from founders to listed companies.",
   },
   {
     category: "Scope",
     question: "What if my matter spans more than one practice area?",
     answer:
-      "This is common — a business sale might touch corporate, tax, and employment law simultaneously. We assign a single lead partner to coordinate specialists across practice groups so you have one point of contact throughout.",
+      "This is common. A business sale, for example, might touch corporate, tax, and employment law simultaneously. We assign a single lead partner to coordinate specialists across practice groups so you have one point of contact throughout.",
   },
 ];

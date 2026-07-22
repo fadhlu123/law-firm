@@ -9,7 +9,7 @@ import { faqs } from "@/data/faqs";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
-    "Answers to common questions about working with Emirates Elite Advocacy and Legal Consultants — fees, consultations, process, and scope of practice.",
+    "Answers to common questions about working with Emirates Elite Advocacy and Legal Consultants: fees, consultations, process, and scope of practice.",
 };
 
 const categories = Array.from(new Set(faqs.map((f) => f.category)));
